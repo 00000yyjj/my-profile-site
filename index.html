@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="여연정 — Project Manager & Product Owner">
-  <title>여연정 | Project Manager · Product Owner</title>
+  <meta name="description" content="Olivia Yeo — Project Manager & Analytics Strategist">
+  <title>Olivia Yeo | Project Manager · Analytics Strategist</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +14,6 @@
   <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Tailwind config extension -->
   <script>
     tailwind.config = {
       theme: {
@@ -27,7 +26,6 @@
     };
   </script>
 
-  <!-- Custom CSS -->
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
 
@@ -35,7 +33,6 @@
       font-family: 'Inter', 'Noto Sans KR', system-ui, sans-serif;
     }
 
-    /* Smooth scroll */
     html {
       scroll-behavior: smooth;
     }
@@ -44,16 +41,14 @@
       scroll-margin-top: 72px;
     }
 
-    /* Hero gradient background */
     #hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #134e4a 100%);
+      background: linear-gradient(135deg, #2d3748 0%, #374151 50%, #1a4d54 100%);
     }
 
-    /* Hero entrance animation */
     @keyframes fadeSlideUp {
       from {
         opacity: 0;
-        transform: translateY(24px);
+        transform: translateY(20px);
       }
       to {
         opacity: 1;
@@ -70,26 +65,17 @@
     }
 
     .animate-hero > *:nth-child(2) {
-      animation-delay: 0.25s;
+      animation-delay: 0.2s;
     }
 
     .animate-hero > *:nth-child(3) {
-      animation-delay: 0.4s;
+      animation-delay: 0.3s;
     }
 
-    .animate-hero > *:nth-child(4) {
-      animation-delay: 0.55s;
-    }
-
-    .animate-hero > *:nth-child(5) {
-      animation-delay: 0.7s;
-    }
-
-    /* Scroll reveal animation */
     .js-reveal {
       opacity: 0;
       transform: translateY(20px);
-      transition: opacity 0.5s ease, transform 0.5s ease;
+      transition: opacity 0.6s ease, transform 0.6s ease;
     }
 
     .js-reveal.is-visible {
@@ -97,7 +83,6 @@
       transform: translateY(0);
     }
 
-    /* Nav link underline effect */
     nav a.nav-link {
       position: relative;
       display: inline-block;
@@ -110,7 +95,7 @@
       left: 0;
       width: 0;
       height: 2px;
-      background: #14b8a6;
+      background: #fbbf24;
       transition: width 0.3s ease;
     }
 
@@ -119,37 +104,12 @@
       width: 100%;
     }
 
-    /* Scroll indicator bounce */
-    @keyframes bounce-slow {
-      0%, 100% {
-        transform: translateY(0);
-      }
-      50% {
-        transform: translateY(8px);
-      }
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #fbbf24;
     }
 
-    .scroll-indicator {
-      animation: bounce-slow 1.8s ease-in-out infinite;
-    }
-
-    /* Project card top accent bar */
-    .project-card {
-      position: relative;
-      overflow: hidden;
-    }
-
-    .project-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: #14b8a6;
-    }
-
-    /* Reduced motion preference */
     @media (prefers-reduced-motion: reduce) {
       *,
       *::before,
@@ -160,328 +120,327 @@
         scroll-behavior: auto !important;
       }
     }
-
-    /* Focus visible styles */
-    button:focus-visible,
-    a:focus-visible {
-      outline: none;
-      ring: 2px;
-      ring-color: #14b8a6;
-      ring-offset: 2px;
-    }
   </style>
 </head>
-<body class="bg-white text-slate-700 antialiased">
+<body class="bg-gray-900 text-gray-300 antialiased">
 
   <!-- STICKY NAVIGATION -->
-  <nav class="sticky top-0 z-50 bg-slate-900 border-b border-slate-800" aria-label="Main navigation">
-    <div class="max-w-6xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
-      <!-- Logo -->
-      <a href="#hero" class="text-white font-semibold text-lg hover:text-teal-400 transition-colors">여연정</a>
+  <nav class="sticky top-0 z-50 bg-gray-800 border-b border-gray-700" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 h-16 flex items-center justify-between">
+      <a href="#hero" class="text-white font-bold text-lg hover:text-yellow-400 transition-colors">Olivia Yeo</a>
 
-      <!-- Desktop nav links -->
-      <div class="hidden md:flex gap-8 items-center">
-        <a href="#about" class="nav-link text-slate-300 hover:text-teal-400 text-sm font-medium transition-colors">About</a>
-        <a href="#skills" class="nav-link text-slate-300 hover:text-teal-400 text-sm font-medium transition-colors">Skills</a>
-        <a href="#projects" class="nav-link text-slate-300 hover:text-teal-400 text-sm font-medium transition-colors">Projects</a>
-        <a href="#contact" class="nav-link text-slate-300 hover:text-teal-400 text-sm font-medium transition-colors">Contact</a>
+      <div class="hidden md:flex gap-6 items-center">
+        <a href="#services" class="nav-link text-gray-400 hover:text-yellow-400 text-sm font-medium transition-colors">Services</a>
+        <a href="#projects" class="nav-link text-gray-400 hover:text-yellow-400 text-sm font-medium transition-colors">Projects</a>
+        <a href="#certifications" class="nav-link text-gray-400 hover:text-yellow-400 text-sm font-medium transition-colors">Certifications</a>
       </div>
 
-      <!-- Mobile menu button -->
-      <button id="menu-btn" class="md:hidden text-white focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 p-2" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <button id="menu-btn" class="md:hidden text-white p-2" aria-label="Menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>
       </button>
     </div>
 
-    <!-- Mobile menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-slate-800 border-t border-slate-700">
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-800 border-t border-gray-700">
       <div class="px-6 py-4 space-y-2">
-        <a href="#about" class="block text-slate-300 hover:text-teal-400 py-2 transition-colors">About</a>
-        <a href="#skills" class="block text-slate-300 hover:text-teal-400 py-2 transition-colors">Skills</a>
-        <a href="#projects" class="block text-slate-300 hover:text-teal-400 py-2 transition-colors">Projects</a>
-        <a href="#contact" class="block text-slate-300 hover:text-teal-400 py-2 transition-colors">Contact</a>
+        <a href="#services" class="block text-gray-400 hover:text-yellow-400 py-2">Services</a>
+        <a href="#projects" class="block text-gray-400 hover:text-yellow-400 py-2">Projects</a>
+        <a href="#certifications" class="block text-gray-400 hover:text-yellow-400 py-2">Certifications</a>
       </div>
     </div>
   </nav>
 
-  <!-- HERO SECTION -->
-  <header id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-10 right-10 w-72 h-72 bg-teal-400 rounded-full blur-3xl"></div>
-      <div class="absolute bottom-10 left-10 w-96 h-96 bg-teal-500 rounded-full blur-3xl"></div>
-    </div>
+  <!-- HERO SECTION - COMPACT -->
+  <header id="hero" class="py-16 md:py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 md:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
 
-    <div class="max-w-3xl mx-auto px-6 text-center relative z-10 animate-hero">
-      <!-- Role badge -->
-      <div class="inline-block mb-6">
-        <span class="inline-block bg-teal-500 bg-opacity-20 border border-teal-400 text-teal-300 px-4 py-2 rounded-full text-sm font-medium">
-          Project Manager · Product Owner
-        </span>
-      </div>
+        <!-- Left Content -->
+        <div class="animate-hero order-2 md:order-1">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-3 h-3 bg-yellow-400 rounded-full"></div>
+            <span class="text-yellow-400 text-sm font-semibold uppercase tracking-wide">Project Manager</span>
+          </div>
 
-      <!-- Name -->
-      <h1 class="text-5xl md:text-7xl font-bold text-white mb-2 tracking-tight">여연정</h1>
-      <p class="text-lg md:text-2xl text-slate-400 font-light mb-6">Yeo Yeonjung</p>
+          <h1 class="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tight leading-tight">
+            Olivia Yeo
+          </h1>
 
-      <!-- Tagline -->
-      <p class="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed max-w-2xl mx-auto">
-        Bridging business and technology through clear communication and thoughtful problem-solving.
-      </p>
+          <p class="text-gray-400 text-base md:text-lg mb-6 leading-relaxed max-w-md">
+            Analytics Strategist & Transformational Leader. Orchestrating data-driven solutions across global initiatives with precision and impact.
+          </p>
 
-      <!-- CTA Buttons -->
-      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-        <a href="#contact" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900">
-          Get In Touch
-        </a>
-        <a href="#projects" class="inline-block border-2 border-teal-400 text-teal-400 hover:bg-teal-400 hover:text-slate-900 font-semibold py-3 px-8 rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900">
-          View Projects
-        </a>
-      </div>
+          <a href="#certifications" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 font-semibold text-sm group transition-colors">
+            View Credentials
+            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+            </svg>
+          </a>
+        </div>
 
-      <!-- Scroll indicator -->
-      <div class="scroll-indicator flex justify-center">
-        <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-        </svg>
+        <!-- Right Content - Stats & Shape -->
+        <div class="order-1 md:order-2 relative">
+          <div class="bg-gray-700 rounded-lg p-8 md:p-12">
+            <div class="grid grid-cols-2 gap-6 md:gap-8">
+              <div class="js-reveal">
+                <div class="stat-number">4</div>
+                <p class="text-gray-400 text-sm">Major Projects</p>
+              </div>
+              <div class="js-reveal" style="animation-delay: 0.1s">
+                <div class="stat-number">3</div>
+                <p class="text-gray-400 text-sm">Certifications</p>
+              </div>
+            </div>
+            <p class="text-gray-400 text-sm mt-8 leading-relaxed">
+              Driving strategic transformation through data-informed decision making and cross-functional excellence.
+            </p>
+          </div>
+        </div>
+
       </div>
     </div>
   </header>
 
-  <!-- ABOUT SECTION -->
-  <section id="about" aria-labelledby="about-heading" class="py-20 bg-white">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-        <!-- Monogram -->
-        <div class="js-reveal flex justify-center md:justify-start">
-          <div class="relative">
-            <div class="w-48 h-48 bg-teal-500 rounded-full flex items-center justify-center ring-4 ring-teal-200 ring-offset-4">
-              <div class="text-center">
-                <p class="text-4xl font-bold text-white">여연정</p>
-              </div>
-            </div>
-          </div>
-        </div>
+  <!-- SERVICES SECTION -->
+  <section id="services" class="py-16 md:py-20 bg-gray-800 border-y border-gray-700">
+    <div class="max-w-7xl mx-auto px-6 md:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-        <!-- About text -->
         <div class="js-reveal">
-          <h2 id="about-heading" class="text-sm font-semibold text-teal-500 uppercase tracking-widest mb-4">About Me</h2>
-          <p lang="en" class="text-lg text-slate-700 leading-relaxed mb-6">
-            A Product Owner passionate about bridging business and technology through clear communication and thoughtful problem-solving.
-          </p>
-          <p lang="en" class="text-lg text-slate-700 leading-relaxed">
-            With experience leading global projects and collaborating across diverse teams, I enjoy turning complex requirements into practical, user-focused solutions. I'm constantly learning, growing, and exploring better ways to create meaningful impact through both technology and human connection.
-          </p>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-yellow-400 bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-yellow-400 text-xl">📊</span>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-lg mb-2">Analytics Implementation</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Architecting comprehensive tracking frameworks and establishing data foundations for enterprise-scale insights.
+              </p>
+            </div>
+          </div>
         </div>
+
+        <div class="js-reveal" style="animation-delay: 0.1s">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-yellow-400 bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-yellow-400 text-xl">🚀</span>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-lg mb-2">Program Orchestration</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Seamlessly coordinating complex initiatives, aligning stakeholders, and ensuring flawless execution.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="js-reveal" style="animation-delay: 0.2s">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-yellow-400 bg-opacity-10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <span class="text-yellow-400 text-xl">🎯</span>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-lg mb-2">Strategic Planning</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Translating complex requirements into actionable solutions with precision and business acumen.
+              </p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- SKILLS SECTION -->
-  <section id="skills" aria-labelledby="skills-heading" class="py-20 bg-slate-50">
-    <div class="max-w-4xl mx-auto px-6 text-center">
-      <h2 id="skills-heading" class="text-sm font-semibold text-teal-500 uppercase tracking-widest mb-4">Skills</h2>
-      <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-12">Technical Stack & Core Competencies</h3>
-
-      <!-- Tech skills -->
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="py-16 md:py-20 bg-gray-900">
+    <div class="max-w-7xl mx-auto px-6 md:px-8">
       <div class="mb-12">
-        <h4 class="text-sm font-semibold text-slate-600 uppercase tracking-wider mb-6">Technical Skills</h4>
-        <div class="flex flex-wrap gap-3 justify-center">
-          <span class="js-reveal bg-teal-50 border border-teal-200 text-teal-700 font-medium py-2 px-5 rounded-full hover:bg-teal-500 hover:text-white hover:border-teal-500 transition-all duration-300 cursor-default" style="transition-delay: 0s;">Google Analytics</span>
-          <span class="js-reveal bg-teal-50 border border-teal-200 text-teal-700 font-medium py-2 px-5 rounded-full hover:bg-teal-500 hover:text-white hover:border-teal-500 transition-all duration-300 cursor-default" style="transition-delay: 0.1s;">Adobe Analytics</span>
-          <span class="js-reveal bg-teal-50 border border-teal-200 text-teal-700 font-medium py-2 px-5 rounded-full hover:bg-teal-500 hover:text-white hover:border-teal-500 transition-all duration-300 cursor-default" style="transition-delay: 0.2s;">SQL</span>
-          <span class="js-reveal bg-teal-50 border border-teal-200 text-teal-700 font-medium py-2 px-5 rounded-full hover:bg-teal-500 hover:text-white hover:border-teal-500 transition-all duration-300 cursor-default" style="transition-delay: 0.3s;">Claude</span>
-        </div>
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Featured Projects</h2>
+        <p class="text-gray-400">Transformational initiatives delivered across diverse domains</p>
       </div>
 
-      <!-- Core competencies -->
-      <div>
-        <h4 class="text-sm font-semibold text-slate-600 uppercase tracking-wider mb-6">Core Competencies</h4>
-        <div class="flex flex-wrap gap-3 justify-center">
-          <span class="js-reveal bg-slate-200 text-slate-700 font-medium py-2 px-5 rounded-full transition-all duration-300 cursor-default" style="transition-delay: 0.4s;">Product Strategy</span>
-          <span class="js-reveal bg-slate-200 text-slate-700 font-medium py-2 px-5 rounded-full transition-all duration-300 cursor-default" style="transition-delay: 0.5s;">Stakeholder Management</span>
-          <span class="js-reveal bg-slate-200 text-slate-700 font-medium py-2 px-5 rounded-full transition-all duration-300 cursor-default" style="transition-delay: 0.6s;">Global Collaboration</span>
-          <span class="js-reveal bg-slate-200 text-slate-700 font-medium py-2 px-5 rounded-full transition-all duration-300 cursor-default" style="transition-delay: 0.7s;">Requirements Gathering</span>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Project 1 -->
+        <div class="js-reveal group">
+          <div class="bg-gray-800 rounded-xl border border-gray-700 hover:border-yellow-400 hover:shadow-xl hover:shadow-yellow-400/10 transition-all duration-300 p-6 h-full flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center text-lg font-bold text-gray-900">
+                📊
+              </div>
+              <span class="text-yellow-400 text-xs font-bold px-3 py-1 bg-yellow-400 bg-opacity-10 rounded">Featured</span>
+            </div>
+            <h3 class="text-white font-bold text-lg mb-2 group-hover:text-yellow-400 transition-colors">
+              Hyundai Department Store GA Implementation
+            </h3>
+            <p class="text-gray-400 text-sm mb-4 flex-grow leading-relaxed">
+              Architected comprehensive Google Analytics infrastructure, establishing enterprise tracking standards and creating the foundational data layer for strategic insights.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700">
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Google Analytics</span>
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Data Strategy</span>
+            </div>
+          </div>
         </div>
+
+        <!-- Project 2 -->
+        <div class="js-reveal group" style="animation-delay: 0.1s">
+          <div class="bg-gray-800 rounded-xl border border-gray-700 hover:border-yellow-400 hover:shadow-xl hover:shadow-yellow-400/10 transition-all duration-300 p-6 h-full flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center text-lg font-bold text-gray-900">
+                🔄
+              </div>
+              <span class="text-yellow-400 text-xs font-bold px-3 py-1 bg-yellow-400 bg-opacity-10 rounded">Key Project</span>
+            </div>
+            <h3 class="text-white font-bold text-lg mb-2 group-hover:text-yellow-400 transition-colors">
+              Chorus Transition Project
+            </h3>
+            <p class="text-gray-400 text-sm mb-4 flex-grow leading-relaxed">
+              Orchestrated seamless platform migration across global operations, aligning cross-functional teams while maintaining zero-disruption deployment.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700">
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Program Management</span>
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Migration</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="js-reveal group" style="animation-delay: 0.2s">
+          <div class="bg-gray-800 rounded-xl border border-gray-700 hover:border-yellow-400 hover:shadow-xl hover:shadow-yellow-400/10 transition-all duration-300 p-6 h-full flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center text-lg font-bold text-gray-900">
+                🎯
+              </div>
+              <span class="text-yellow-400 text-xs font-bold px-3 py-1 bg-yellow-400 bg-opacity-10 rounded">Strategic</span>
+            </div>
+            <h3 class="text-white font-bold text-lg mb-2 group-hover:text-yellow-400 transition-colors">
+              Tender Enhancement Project
+            </h3>
+            <p class="text-gray-400 text-sm mb-4 flex-grow leading-relaxed">
+              Redesigned procurement workflows through meticulous requirements analysis, delivering streamlined processes that enhanced operational efficiency.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700">
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Requirements Analysis</span>
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Process Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="js-reveal group" style="animation-delay: 0.3s">
+          <div class="bg-gray-800 rounded-xl border border-gray-700 hover:border-yellow-400 hover:shadow-xl hover:shadow-yellow-400/10 transition-all duration-300 p-6 h-full flex flex-col">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center text-lg font-bold text-gray-900">
+                ⚙️
+              </div>
+              <span class="text-yellow-400 text-xs font-bold px-3 py-1 bg-yellow-400 bg-opacity-10 rounded">Delivered</span>
+            </div>
+            <h3 class="text-white font-bold text-lg mb-2 group-hover:text-yellow-400 transition-colors">
+              Tariff Surcharge Inquiry System
+            </h3>
+            <p class="text-gray-400 text-sm mb-4 flex-grow leading-relaxed">
+              Managed end-to-end product lifecycle, translating complex tariff requirements into intuitive systems while fostering stakeholder alignment.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-700">
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Product Management</span>
+              <span class="text-xs text-gray-400 bg-gray-700 px-2 py-1 rounded">Operations</span>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS SECTION - CLEAN CARD LAYOUT -->
-  <section id="projects" aria-labelledby="projects-heading" class="py-16 bg-gradient-to-br from-slate-50 via-white to-slate-50">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-10">
-        <h2 id="projects-heading" class="text-sm font-semibold text-teal-500 uppercase tracking-widest mb-3">Portfolio</h2>
-        <h3 class="text-3xl md:text-4xl font-bold text-slate-900">Featured Projects</h3>
+  <!-- CERTIFICATIONS SECTION -->
+  <section id="certifications" class="py-16 md:py-20 bg-gray-800 border-t border-gray-700">
+    <div class="max-w-7xl mx-auto px-6 md:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12">Professional Credentials</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- ADSP -->
+        <div class="js-reveal">
+          <div class="bg-gray-700 rounded-xl border border-gray-600 hover:border-yellow-400 transition-all duration-300 p-8 text-center h-full">
+            <div class="text-4xl mb-4">📜</div>
+            <h3 class="text-white font-bold text-xl mb-2">ADSP</h3>
+            <p class="text-gray-400 text-sm mb-4">Advanced Data Analytics Semi-Professional</p>
+            <div class="pt-4 border-t border-gray-600">
+              <p class="text-gray-500 text-xs">Data Analytics & Strategy</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SQLD -->
+        <div class="js-reveal" style="animation-delay: 0.1s">
+          <div class="bg-gray-700 rounded-xl border border-gray-600 hover:border-yellow-400 transition-all duration-300 p-8 text-center h-full">
+            <div class="text-4xl mb-4">🗄️</div>
+            <h3 class="text-white font-bold text-xl mb-2">SQLD</h3>
+            <p class="text-gray-400 text-sm mb-4">SQL Developer Certification</p>
+            <div class="pt-4 border-t border-gray-600">
+              <p class="text-gray-500 text-xs">Database & Query Proficiency</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- OPIC -->
+        <div class="js-reveal" style="animation-delay: 0.2s">
+          <div class="bg-gray-700 rounded-xl border border-gray-600 hover:border-yellow-400 transition-all duration-300 p-8 text-center h-full">
+            <div class="text-4xl mb-4">🎤</div>
+            <h3 class="text-white font-bold text-xl mb-2">OPIC-IH</h3>
+            <p class="text-gray-400 text-sm mb-4">Oral Proficiency Interview</p>
+            <div class="pt-4 border-t border-gray-600">
+              <p class="text-gray-500 text-xs">Intermediate-High English Level</p>
+            </div>
+          </div>
+        </div>
+
       </div>
 
-      <!-- First Row - 3 Cards -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
-        <!-- Project Card 1 -->
-        <div class="js-reveal group">
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-teal-300 transition-all duration-300 p-6 h-full flex flex-col">
-            <!-- Icon + Badge -->
-            <div class="flex items-start justify-between mb-4">
-              <div class="w-14 h-14 bg-gradient-to-br from-teal-100 to-teal-50 rounded-xl flex items-center justify-center text-2xl shadow-sm">📊</div>
-              <span class="inline-block bg-teal-100 text-teal-700 px-3 py-1 rounded-lg text-xs font-bold">PM</span>
-            </div>
-
-            <!-- Title -->
-            <h4 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-teal-600 transition-colors">현대백화점 GA 구축</h4>
-
-            <!-- Category -->
-            <p class="text-sm text-slate-600 mb-4 flex items-center gap-1">
-              <span>Analytics</span>
-              <span class="text-slate-400">·</span>
-              <span>Implementation</span>
-            </p>
-
-            <!-- Description -->
-            <p class="text-sm text-slate-600 mb-4 flex-grow leading-relaxed">
-              Google Analytics 플랫폼 구축 및 운영, 추적 표준 수립
-            </p>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-100">
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Google Analytics</span>
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Data</span>
-            </div>
-          </div>
+      <!-- Skills -->
+      <div class="mt-16 pt-12 border-t border-gray-700">
+        <h3 class="text-xl font-bold text-white mb-8">Core Competencies</h3>
+        <div class="flex flex-wrap gap-3">
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">📊 Google Analytics</span>
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">📈 Adobe Analytics</span>
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">🔍 SQL</span>
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">🤖 Claude AI</span>
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">🎯 Strategic Planning</span>
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">👥 Stakeholder Management</span>
+          <span class="text-sm px-4 py-2 bg-gray-700 text-gray-300 rounded-full hover:bg-yellow-400 hover:text-gray-900 transition-colors">🌐 Global Collaboration</span>
         </div>
-
-        <!-- Project Card 2 -->
-        <div class="js-reveal group">
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-blue-300 transition-all duration-300 p-6 h-full flex flex-col">
-            <!-- Icon + Badge -->
-            <div class="flex items-start justify-between mb-4">
-              <div class="w-14 h-14 bg-gradient-to-br from-blue-100 to-blue-50 rounded-xl flex items-center justify-center text-2xl shadow-sm">🔄</div>
-              <span class="inline-block bg-blue-100 text-blue-700 px-3 py-1 rounded-lg text-xs font-bold">PO</span>
-            </div>
-
-            <!-- Title -->
-            <h4 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">Chorus Transition</h4>
-
-            <!-- Category -->
-            <p class="text-sm text-slate-600 mb-4 flex items-center gap-1">
-              <span>Infrastructure</span>
-              <span class="text-slate-400">·</span>
-              <span>Migration</span>
-            </p>
-
-            <!-- Description -->
-            <p class="text-sm text-slate-600 mb-4 flex-grow leading-relaxed">
-              플랫폼 마이그레이션 관리, 크로스펑셔널 팀 조율
-            </p>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-100">
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Platform</span>
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Coordination</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project Card 3 -->
-        <div class="js-reveal group">
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-green-300 transition-all duration-300 p-6 h-full flex flex-col">
-            <!-- Icon + Badge -->
-            <div class="flex items-start justify-between mb-4">
-              <div class="w-14 h-14 bg-gradient-to-br from-green-100 to-green-50 rounded-xl flex items-center justify-center text-2xl shadow-sm">⚙️</div>
-              <span class="inline-block bg-green-100 text-green-700 px-3 py-1 rounded-lg text-xs font-bold">PM</span>
-            </div>
-
-            <!-- Title -->
-            <h4 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-green-600 transition-colors">Tariff Surcharge System</h4>
-
-            <!-- Category -->
-            <p class="text-sm text-slate-600 mb-4 flex items-center gap-1">
-              <span>Development</span>
-              <span class="text-slate-400">·</span>
-              <span>Operations</span>
-            </p>
-
-            <!-- Description -->
-            <p class="text-sm text-slate-600 mb-4 flex-grow leading-relaxed">
-              요금 조회 시스템 개발 감독, 전체 생명주기 관리
-            </p>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-100">
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Requirements</span>
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Lifecycle</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Second Row - 1 Card (wider) -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        <!-- Project Card 4 - spans 1 column -->
-        <div class="js-reveal group">
-          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-purple-300 transition-all duration-300 p-6 h-full flex flex-col">
-            <!-- Icon + Badge -->
-            <div class="flex items-start justify-between mb-4">
-              <div class="w-14 h-14 bg-gradient-to-br from-purple-100 to-purple-50 rounded-xl flex items-center justify-center text-2xl shadow-sm">🎨</div>
-              <span class="inline-block bg-purple-100 text-purple-700 px-3 py-1 rounded-lg text-xs font-bold">PO</span>
-            </div>
-
-            <!-- Title -->
-            <h4 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-purple-600 transition-colors">Surcharge Creation UI</h4>
-
-            <!-- Category -->
-            <p class="text-sm text-slate-600 mb-4 flex items-center gap-1">
-              <span>UX Design</span>
-              <span class="text-slate-400">·</span>
-              <span>Planning</span>
-            </p>
-
-            <!-- Description -->
-            <p class="text-sm text-slate-600 mb-4 flex-grow leading-relaxed">
-              UI/UX 설계 및 명확한 제품 사양 작성
-            </p>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-100">
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">UI/UX</span>
-              <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full text-xs font-medium">Design</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Empty space for alignment -->
-        <div class="hidden md:block"></div>
-        <div class="hidden md:block"></div>
       </div>
     </div>
   </section>
 
   <!-- CONTACT SECTION -->
-  <section id="contact" aria-labelledby="contact-heading" class="py-20 bg-slate-900">
-    <div class="max-w-lg mx-auto px-6 text-center">
-      <h2 id="contact-heading" class="text-sm font-semibold text-teal-400 uppercase tracking-widest mb-4">Get In Touch</h2>
-      <h3 class="text-3xl md:text-4xl font-bold text-white mb-6">Let's Connect</h3>
-      <p class="text-slate-400 text-lg mb-8">
-        I'm always interested in hearing about new projects and opportunities. Feel free to reach out!
+  <section id="contact" class="py-16 md:py-20 bg-gray-900">
+    <div class="max-w-3xl mx-auto px-6 md:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Let's Connect</h2>
+      <p class="text-gray-400 text-lg mb-8">
+        Ready to collaborate on data-driven initiatives or explore new opportunities?
       </p>
 
-      <a href="mailto:00000yyjj@gmail.com" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 mb-4">
-        Send Me an Email
+      <a href="mailto:00000yyjj@gmail.com" class="inline-block bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-3 px-8 rounded-lg transition-all duration-300 hover:scale-105 mb-6">
+        Get In Touch
       </a>
 
-      <p class="text-slate-400 text-sm">
-        <span class="inline-block">📧 00000yyjj@gmail.com</span>
+      <p class="text-gray-500 text-sm">
+        ✉️ 00000yyjj@gmail.com
       </p>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="bg-slate-900 border-t border-slate-800 py-8">
-    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-      <p class="text-slate-400 text-sm">© 2026 여연정 · All rights reserved.</p>
+  <footer class="bg-gray-800 border-t border-gray-700 py-8">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-gray-500 text-sm">© 2026 Olivia Yeo · All rights reserved</p>
       <div class="flex gap-4">
-        <a href="mailto:00000yyjj@gmail.com" aria-label="Send email to 여연정" class="text-slate-400 hover:text-teal-400 transition-colors focus-visible:ring-2 focus-visible:ring-teal-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 p-2">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+        <a href="mailto:00000yyjj@gmail.com" class="text-gray-500 hover:text-yellow-400 transition-colors p-2" aria-label="Email">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
             <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
             <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
           </svg>
@@ -490,27 +449,20 @@
     </div>
   </footer>
 
-  <!-- JavaScript -->
   <script>
-    // Mobile menu toggle
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
 
     menuBtn.addEventListener('click', () => {
-      const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
-      menuBtn.setAttribute('aria-expanded', !isExpanded);
       mobileMenu.classList.toggle('hidden');
     });
 
-    // Close mobile menu on link click
     mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
-        menuBtn.setAttribute('aria-expanded', 'false');
         mobileMenu.classList.add('hidden');
       });
     });
 
-    // Scroll spy - highlight active nav link
     const navLinks = document.querySelectorAll('nav a.nav-link');
     const sections = document.querySelectorAll('section[id], header[id]');
 
@@ -518,16 +470,9 @@
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            // Remove active from all links
             navLinks.forEach((link) => link.classList.remove('active'));
-
-            // Add active to current section's link
-            const activeLink = document.querySelector(
-              `nav a.nav-link[href="#${entry.target.id}"]`
-            );
-            if (activeLink) {
-              activeLink.classList.add('active');
-            }
+            const activeLink = document.querySelector(`nav a.nav-link[href="#${entry.target.id}"]`);
+            if (activeLink) activeLink.classList.add('active');
           }
         });
       },
@@ -536,7 +481,6 @@
 
     sections.forEach((section) => sectionObserver.observe(section));
 
-    // Reveal animation on scroll
     const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
